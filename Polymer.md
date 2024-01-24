@@ -1,0 +1,1 @@
+![](https://assets-global.website-files.com/6568cc08c3912b699b50e0bb/656e9220a96bc95cee33bd4a_Polymer-Architecture.png)
